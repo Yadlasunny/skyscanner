@@ -1,0 +1,8 @@
+[
+  {"city": "petalborough", "kind": "rental_car", "title": "Budget Rentals"},
+  {"city": "petalborough", "kind": "rental_car", "title": "Petalborough Auto Hire"},
+  {"city": "rustburg", "kind": "rental_car", "title": "Rustburg Car Rentals"},
+  {"city": "rustburg", "kind": "rental_car", "title": "QuickDrive Rustburg"},
+  {"city": "shaleport", "kind": "rental_car", "title": "Coastal Car Hire"},
+  {"city": "shaleport", "kind": "rental_car", "title": "Shaleport Wheels"}
+]
